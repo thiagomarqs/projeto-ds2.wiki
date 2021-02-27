@@ -17,3 +17,13 @@
   - Python e Java, Orientação a Objetos;
   - Mapeamento e Modelagem de Processos de Negócios, Desenvolvimento de Processos com a notação BPMN;  
   - Desenvolvimento para Modelagens e Gerenciamento baseada em UML no Enterprise Architect.
+
+### João Guilherme Silvério Martins: 
+* Estudante do 3º semestre de Sistemas de Informação no Mackenzie.  
+* Conhecimentos: 
+  - Inglês Avançado;
+  - Java, orientação à objeto;
+  - Modelagem e desenvolvimento de banco de dados em Oracle SQL;
+  - Conhecimentos em HTML e CSS;
+  - Pacote Office e Windows;
+  - Conhecimentos em Python.

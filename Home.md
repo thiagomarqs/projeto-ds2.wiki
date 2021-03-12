@@ -29,8 +29,8 @@
   - Conhecimentos em Python.
 
 ### Rafael Onishi Yoshizumi:
-# Estudante do 8º semestre de Sistemas de Informação no Mackenzie.  
-# Conhecimentos:
+* Estudante do 8º semestre de Sistemas de Informação no Mackenzie.  
+* Conhecimentos:
   - Inglês Avançado;
   - Experiência em pequenos projetos de APIs com os frameworks Hibernate e Spring Boot;
   - Java, orientação à objeto;

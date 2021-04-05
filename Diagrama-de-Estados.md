@@ -1,3 +1,3 @@
 # Diagrama de estados
-
-<a href="https://imgbb.com/"><img src="https://i.ibb.co/g9Xttrj/DIAGRAMA-DE-ESTADOS.jpg" alt="DIAGRAMA-DE-ESTADOS" border="0"></a>
+## Diagrama de estados para a entidade "Entrega"
+<a href="https://i.ibb.co/7KQ88gy/estados2.jpg"><img src="https://i.ibb.co/7KQ88gy/estados2.jpg" alt="DIAGRAMA-DE-ESTADOS" border="0"></a>

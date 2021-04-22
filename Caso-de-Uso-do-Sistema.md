@@ -1,4 +1,4 @@
 # **Caso de Uso do Sistema**
 
 
-<a href="https://ibb.co/wwT6dqX"><img src="https://i.ibb.co/jWd48Y2/DS2.jpg" alt="DS2" border="0"></a>
+<a href="https://ibb.co/9hLyRcH"><img src="https://i.ibb.co/G9LCgnQ/Diagrama-de-Caso-de-Uso.jpg" alt="DS2" border="0"></a>

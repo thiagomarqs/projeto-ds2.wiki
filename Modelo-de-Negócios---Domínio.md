@@ -1,6 +1,6 @@
 # DIAGRAMA DE CLASSE
 
-<a href="https://ibb.co/ctXkz54"><img src="https://i.ibb.co/ZK1Gysq/Diagrama-Analysis-Patterns.jpg" alt="Diagrama-Analysis-Patterns" border="0"></a>
+<a href="https://ibb.co/C5t8qsb"><img src="https://i.ibb.co/8DBsJ4r/DS2-1.jpg" alt="DS2-1" border="0"></a>
 
 ## Justificativa
 

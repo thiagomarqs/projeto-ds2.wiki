@@ -6,7 +6,7 @@ Os padrões GRASP aplicados foram:
 * Controller  
 
 ## Disponibilizar produto
-![Disponibilizar Produto](https://i.ibb.co/Q930vCd/disponibilzar-produto-v3.jpg)
+![Disponibilizar Produto](https://i.ibb.co/WgT7Hn9/disponibilzar-produto-v4.jpg)
 
 ## Realizar pedido
 ![Realizar Pedido](https://i.ibb.co/bKHKRT2/realizar-pedido-v3.jpg)
